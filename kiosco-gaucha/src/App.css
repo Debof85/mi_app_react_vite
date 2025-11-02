@@ -1,0 +1,35 @@
+.topBar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px;
+}
+
+.viewCategories {
+  display: flex;
+  gap: 15px;
+}
+
+.viewCategory {
+  cursor: pointer;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.2s;
+}
+
+.viewCategory:hover {
+  background-color: #ffe5e0;
+}
+
+.viewCategory.active {
+  background-color: #da594a;
+  color: white;
+}
+
+.icon {
+  font-size: 1.2rem;
+}

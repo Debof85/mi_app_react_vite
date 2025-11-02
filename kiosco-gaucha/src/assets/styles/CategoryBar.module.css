@@ -1,0 +1,42 @@
+.bar {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  scroll-snap-type: x mandatory;
+}
+
+.category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  scroll-snap-align: start;
+  transition: transform 0.2s ease;
+}
+
+.category:hover {
+  transform: scale(1.05);
+}
+
+.icon {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.75rem;
+  text-align: center;
+  margin-top: 0.3rem;
+  color: #333;
+}
+.category.active {
+  color: #d50000;
+  font-weight: bold;
+}
